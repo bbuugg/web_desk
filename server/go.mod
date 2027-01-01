@@ -10,7 +10,7 @@ require (
 	github.com/gorilla/websocket v1.5.3
 	github.com/shirou/gopsutil/v4 v4.26.3
 	github.com/ulikunitz/xz v0.5.15
-	golang.org/x/text v0.34.0
+	golang.org/x/text v0.39.0
 )
 
 require (
